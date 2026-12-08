@@ -29,7 +29,9 @@ I focus on **Industrial Automation (Industry 4.0)** and **Cyber-Physical Systems
    * Hybrid Cyber-Physical System integrating a **Raspberry Pi (Edge AI)** with a **Siemens S7-1200 PLC** acting as a deterministic safety authority (action limiting, angle-limit overrides). Benchmarking an LQR baseline against a Sim2Real Reinforcement Learning (RL) policy.
 2. **[Modular Omni-Wheel Mobile Manipulator](https://github.com/Mohamed-3baid/modular-omni-wheel-mobile-manipulator)** *(Completed)*
    * Holonomic 4-wheel Mecanum mobile robot and robotic manipulator built under VDI 2206 methodology, coordinating omnidirectional motion, arm actuation, and QR-based autonomous pick-and-place.
-3. **Air-Powered Vehicle & Obstacle Avoidance Robot** *(Arduino)*
+3. **[Furuta Pendulum: Hybrid Control & Arduino HIL Digital Twin](https://github.com/YOUR_USERNAME/furuta-pendulum-hybrid-control-hil)** *(Near Completion)*
+   * Euler-Lagrange modelling, Simscape validation, **MATLAB Stateflow** hybrid swing-up/stabilization, and real-time **Arduino HIL** benchmarking (**LQR** vs. **Pole Placement** vs. **PID+PD**).  
+4. **Air-Powered Vehicle & Obstacle Avoidance Robot** *(Arduino)*
    * Designed a compressed-air-powered vehicle with Arduino-controlled air release and an autonomous ultrasonic/IR obstacle-avoidance robot.
 
 ---
