@@ -2,7 +2,7 @@
 
 **Mechatronics Engineering Student (Ain Shams University, Class of 2027) | Industrial Automation & Control**
 
-I focus on **Industrial Automation (Industry 4.0)** and **Cyber-Physical Systems**, combining hands-on PLC programming (**Siemens S7-1200 / TIA Portal**), field experience with heavy hoisting equipment, and embedded robotics to build deterministic, hardware-validated engineering systems.
+I focus on **Industrial Automation (Industry 4.0)** and **Cyber-Physical Systems**, combining hands-on PLC programming (**Siemens S7-1200 & S7-300 / TIA Portal & SIMATIC Manager**), field experience with heavy hoisting equipment, and embedded robotics to build deterministic, hardware-validated engineering systems.
 
 ---
 
